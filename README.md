@@ -1,14 +1,14 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:09090b,100:000000&height=220&section=header&text=MUHAMMAD%20HASEEB%20HASSAN&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%E2%80%A2%20Systems%20Architect%20%E2%80%A2%20AI%20Builder&descSize=16&descAlignY=55&animation=twinkling&stroke=3f3f46&strokeWidth=1" width="100%"/>
+<a href="https://haseebhassan.me">  <img src="./profile-hero.svg" width="100%" alt="Muhammad Haseeb Hassan — software engineer and AI builder"/></a>
 
   <br/>
 
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=16&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&width=720&lines=❯+Architecting+Scalable+Cloud-Native+Platforms;❯+Engineering+RAG+Pipelines+%26+AI+Systems;❯+Building+with+Next.js,+FastAPI,+and+Kubernetes;❯+Open+to+Internships+%26+Full-Time+Roles)](https://haseebhassan.vercel.app)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=16&duration=2500&pause=1000&color=A855F7&center=true&vCenter=true&width=720&lines=❯+Architecting+Scalable+Cloud-Native+Platforms;❯+Engineering+RAG+Pipelines+%26+AI+Systems;❯+Building+with+Next.js,+FastAPI,+and+Kubernetes;❯+Open+to+Internships+%26+Full-Time+Roles)](https://haseebhassan.me)
 
   <br/>
   
-  <a href="https://haseebhassan.vercel.app" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-haseebhassan.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white&border=3f3f46"/></a>&nbsp;
+  <a href="https://haseebhassan.me" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-haseebhassan.me-000000?style=for-the-badge&logo=vercel&logoColor=white&border=3f3f46"/></a>&nbsp;
   <a href="mailto:muhammadhaseebhassan23@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Drop_a_Line-000000?style=for-the-badge&logo=gmail&logoColor=white&border=3f3f46"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/muhammad-haseeb-hassan-9397a22b5"><img src="https://img.shields.io/badge/LINKEDIN-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white&border=3f3f46"/></a>
 
@@ -27,7 +27,7 @@
 ### 🤖 VentureFit v2.0
 **AI-Powered Startup Validation Engine**
 <br/>
-Engineered a 9-module RAG pipeline utilizing sentence-transformers for semantic retrieval over a 3M-record FAISS index. Built an unsupervised ML analytics engine (HDBSCAN clustering) to analyze live data from Reddit, HN, and GitHub.
+Built multi-query retrieval over a 3M-vector FAISS index and clustered customer complaints with HDBSCAN for a final-year team project.
 <br/><br/>
 `FastAPI` `Next.js` `PostgreSQL` `FAISS` `BERTopic`
 
@@ -35,9 +35,9 @@ Engineered a 9-module RAG pipeline utilizing sentence-transformers for semantic 
 <td width="50%" valign="top">
 
 ### 💸 SmartSpend
-**Autonomous Wealth Management Platform**
+**AI-assisted expense tracking**
 <br/>
-A production-grade FinTech SaaS featuring an AI-powered expense categorizer via OpenRouter and robust anomaly detection. Includes full Stripe integration and secure Vercel Cron processing.
+Built an expense tracker with AI categorization via OpenRouter, anomaly detection, Stripe integration and scheduled processing.
 <br/><br/>
 `Next.js 16` `TypeScript` `MongoDB` `Stripe` `OpenRouter`
 
@@ -49,7 +49,7 @@ A production-grade FinTech SaaS featuring an AI-powered expense categorizer via 
 ### 🌐 Tekron
 **Cloud-Native MERN E-Commerce Platform**
 <br/>
-Orchestrated a highly scalable containerized Kubernetes deployment on AWS EC2 via Minikube. Integrated Redis caching, Socket.IO real-time events, and Jenkins CI/CD pipeline with Selenium automation.
+Deployed a containerized MERN storefront on AWS EC2 with Minikube, integrating Redis, Socket.IO and Jenkins CI/CD with Selenium.
 <br/><br/>
 `Next.js 14` `Redis` `Docker` `Kubernetes` `AWS EC2`
 
