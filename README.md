@@ -1,6 +1,6 @@
 <!-- A self-contained profile: first-party artwork, actual project screenshots, no external badge services. -->
 <a href="https://haseebhassan.me">
-  <img src="./profile-kinetic.svg" alt="Muhammad Haseeb Hassan — software engineer and product builder. Full-stack products, applied AI, and backend systems." width="100%"/>
+  <img src="./profile-kinetic-v2.svg" alt="Muhammad Haseeb Hassan — software engineer and product builder. Full-stack products, applied AI, and backend systems." width="100%"/>
 </a>
 
 I build complete web products, AI retrieval systems and the infrastructure behind them. My work spans product design, frontend engineering, API design, data pipelines and deployment.
@@ -11,7 +11,13 @@ I build complete web products, AI retrieval systems and the infrastructure behin
 
 ### VentureFit — AI-powered startup validation
 
-My final-year team project. [Explore my portfolio](https://haseebhassan.me) for public project information.
+<a href="https://haseebhassan.me"><img src="https://haseebhassan.me/projects/venturefit-v2.webp" width="100%" alt="VentureFit dashboard, as featured on my portfolio"/></a>
+
+A nine-module AI startup validation platform that turns an idea into evidence-backed market research. It combines semantic retrieval, thematic clustering of customer complaints, competitor gap analysis, and personalized go-to-market and launch plans.
+
+**Next.js · FastAPI · PostgreSQL · FAISS · HDBSCAN · sentence-transformers**
+
+Final-year team project. [Project showcase](https://haseebhassan.me)
 
 <table>
 <tr>
