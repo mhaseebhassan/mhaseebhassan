@@ -1,6 +1,6 @@
 <!-- A self-contained profile: first-party artwork, actual project screenshots, no external badge services. -->
 <a href="https://haseebhassan.me">
-  <img src="./profile-kinetic-slow.svg" alt="Muhammad Haseeb Hassan — software engineer and product builder. Full-stack products, applied AI, and backend systems." width="100%"/>
+  <img src="./profile-kinetic-editorial.svg" alt="Muhammad Haseeb Hassan — software engineer and product builder. Full-stack products, applied AI, and backend systems." width="100%"/>
 </a>
 
 I build complete web products, AI retrieval systems and the infrastructure behind them. My work spans product design, frontend engineering, API design, data pipelines and deployment.
